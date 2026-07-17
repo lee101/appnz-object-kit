@@ -1,0 +1,10 @@
+{
+  "name": "@appnz/object-kit",
+  "version": "0.2.0",
+  "description": "Procedural object and image-to-3D recipes with deterministic OBJ exports.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "repository": "https://github.com/lee101/appnz-object-kit",
+  "scripts": { "test": "node --test" }
+}
